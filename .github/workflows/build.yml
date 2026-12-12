@@ -25,6 +25,8 @@ jobs:
       - uses: actions/checkout@v7
       - name: Setup .NET
         uses: actions/setup-dotnet@v6
+        env:
+          DOTNET_INSTALL_DIR: ${{ runner.temp }}/dotnet10
         with:
           dotnet-version: ${{ env.DOTNET_VERSION }}
       - name: Report toolchain versions
