@@ -29,8 +29,8 @@ The public rating API and package IDs are unchanged.
 
 Android development requires the Android SDK supported by the installed .NET 11
 workload. iOS development requires macOS and the Xcode version required by the
-installed iOS workload. Android requires API 23 (Android 6.0) because the
-upgraded AndroidX dependencies no longer support API 21. iOS requires iOS 15.0,
+installed iOS workload. Android requires API 24 (Android 7.0), the minimum
+supported by the .NET 11 Android workload. iOS requires iOS 15.0,
 matching the minimum supported by the .NET 11 iOS workload.
 
 ## Usage
