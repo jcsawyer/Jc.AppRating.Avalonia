@@ -22,19 +22,16 @@ This includes the in-app rating functionality for Android and iOS as well as the
 
 ## Requirements
 
-This version requires .NET 10 and Avalonia 12.1.4 or later within the 12.x series,
-plus the Android and/or iOS .NET workloads. .NET 9 and Avalonia 11 are no longer
+This version requires .NET 11 and Avalonia 12.1.4 or later within the 12.x series,
+plus the Android and/or iOS .NET workloads. .NET 10 and earlier are no longer
 supported by this version; use an earlier package version for those targets.
 The public rating API and package IDs are unchanged.
 
-Android development requires the Android SDK supported by the installed .NET 10
+Android development requires the Android SDK supported by the installed .NET 11
 workload. iOS development requires macOS and the Xcode version required by the
-installed iOS workload. Android now requires API 23 (Android 6.0) because the
-upgraded AndroidX dependencies no longer support API 21. iOS now requires iOS 15.0,
-the minimum supported by the current .NET 10 iOS workload.
-
-CI uses the macOS 26 runner with Xcode 26.6 and workload set `10.0.401` to keep
-those toolchain versions compatible. Newer workloads may require a newer Xcode.
+installed iOS workload. Android requires API 24 (Android 7.0), the minimum
+supported by the .NET 11 Android workload. iOS requires iOS 15.0,
+matching the minimum supported by the .NET 11 iOS workload.
 
 ## Usage
 
